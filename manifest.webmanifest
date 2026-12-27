@@ -1,0 +1,12 @@
+{
+  "name":"Sakina · Planner Ramadan",
+  "short_name":"Sakina Ramadan",
+  "description":"Planner interativo gratuito para acompanhar sua jornada no Ramadan.",
+  "lang":"pt-BR",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#071a12",
+  "theme_color":"#071a12",
+  "icons":[]
+}
